@@ -2,7 +2,7 @@
 type: article
 slug: diving-isles-of-abyss
 title: "ПОИСК СОКРОВИЩ В СЦЕНАРИИ «ОСТРОВА БЕЗДНЫ»"
-description: "Поиск карт сокровищ и как ."
+description: "Поиск карт сокровищ и как найти спрятанные сокровища под водой."
 order: 84
 image: /static/abyss/abyss-logo.webp
 ---
